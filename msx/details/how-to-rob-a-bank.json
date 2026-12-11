@@ -1,37 +1,44 @@
 {
   "type": "pages",
+  "important": true,
   "headline": "How to Rob a Bank",
-  "template": {
-    "type": "separate",
-    "layout": "0,0,4,6",
-    "color": "msx-glass"
-  },
-  "items": [
+  "pages": [
     {
-      "type": "separate",
-      "title": "How to Rob a Bank",
-      "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "imageFiller": "height-center",
-      "imageOverlay": 0,
-      "imagePreload": false
-    },
-    {
-      "type": "separate",
-      "title": "How to Rob a Bank",
-      "headline": "2026 · 122 Min · IMDb 6.5",
-      "text": "Action · Krimi · Thriller"
-    },
-    {
-      "type": "button",
-      "icon": "play",
-      "label": "Anbieterseite öffnen",
-      "action": "link:https://www.kellerkino.com/action/how-to-rob-a-bank/"
-    },
-    {
-      "type": "button",
-      "icon": "arrow-back",
-      "label": "Zurück",
-      "action": "back"
+      "headline": "{txt:msx-yellow:2026}{sp}·{sp}122 Min · IMDb 6.5",
+      "items": [
+        {
+          "type": "default",
+          "layout": "0,0,4,6",
+          "label": "How to Rob a Bank",
+          "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+          "imageFiller": "cover"
+        },
+        {
+          "type": "teaser",
+          "layout": "4,0,8,1",
+          "label": "How to Rob a Bank"
+        },
+        {
+          "type": "default",
+          "layout": "4,1,8,2",
+          "label": "Action · Krimi · Thriller",
+          "headline": "Eine Bande inszeniert spektakuläre Banküberfälle live in sozialen Medien und gerät ins Visier eines erfahrenen FBI-Agenten."
+        },
+        {
+          "type": "button",
+          "layout": "4,3,4,1",
+          "icon": "play",
+          "label": "Anbieterseite öffnen",
+          "action": "link:https://www.kellerkino.com/action/how-to-rob-a-bank/"
+        },
+        {
+          "type": "button",
+          "layout": "8,3,3,1",
+          "icon": "arrow-back",
+          "label": "Zurück",
+          "action": "back"
+        }
+      ]
     }
   ]
 }
