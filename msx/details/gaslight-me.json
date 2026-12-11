@@ -1,37 +1,44 @@
 {
   "type": "pages",
+  "important": true,
   "headline": "Gaslight Me",
-  "template": {
-    "type": "separate",
-    "layout": "0,0,4,6",
-    "color": "msx-glass"
-  },
-  "items": [
+  "pages": [
     {
-      "type": "separate",
-      "title": "Gaslight Me",
-      "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
-      "imageFiller": "height-center",
-      "imageOverlay": 0,
-      "imagePreload": false
-    },
-    {
-      "type": "separate",
-      "title": "Gaslight Me",
-      "headline": "2025 · 92 Min · IMDb 4.5",
-      "text": "Thriller · Drama"
-    },
-    {
-      "type": "button",
-      "icon": "play",
-      "label": "Anbieterseite öffnen",
-      "action": "link:https://www.kellerkino.com/drama/gaslight-me/"
-    },
-    {
-      "type": "button",
-      "icon": "arrow-back",
-      "label": "Zurück",
-      "action": "back"
+      "headline": "{txt:msx-yellow:2025}{sp}·{sp}92 Min · IMDb 4.5",
+      "items": [
+        {
+          "type": "default",
+          "layout": "0,0,4,6",
+          "label": "Gaslight Me",
+          "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
+          "imageFiller": "cover"
+        },
+        {
+          "type": "teaser",
+          "layout": "4,0,8,1",
+          "label": "Gaslight Me"
+        },
+        {
+          "type": "default",
+          "layout": "4,1,8,2",
+          "label": "Thriller · Drama",
+          "headline": "Nach einem rätselhaften Unfall versucht Mia, ihre Erinnerungen zurückzugewinnen und herauszufinden, was wirklich geschehen ist."
+        },
+        {
+          "type": "button",
+          "layout": "4,3,4,1",
+          "icon": "play",
+          "label": "Anbieterseite öffnen",
+          "action": "link:https://www.kellerkino.com/drama/gaslight-me/"
+        },
+        {
+          "type": "button",
+          "layout": "8,3,3,1",
+          "icon": "arrow-back",
+          "label": "Zurück",
+          "action": "back"
+        }
+      ]
     }
   ]
 }
