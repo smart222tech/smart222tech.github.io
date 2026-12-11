@@ -9,30 +9,26 @@
   "items": [
     {
       "type": "separate",
-      "layout": "0,0,4,6",
       "title": "Onslaught – Der perfekte Soldat",
       "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
-      "imageFiller": "fit",
+      "imageFiller": "height-center",
       "imageOverlay": 0,
-      "imagePreload": true
+      "imagePreload": false
     },
     {
       "type": "separate",
-      "layout": "4,0,8,2",
       "title": "Onslaught – Der perfekte Soldat",
       "headline": "2026 · 92 Min · IMDb 5.4",
       "text": "Action · Horror · Thriller"
     },
     {
       "type": "button",
-      "layout": "4,3,4,1",
       "icon": "play",
-      "label": "Kellerkino-Anbieterseite öffnen",
+      "label": "Anbieterseite öffnen",
       "action": "link:https://www.kellerkino.com/horror/onslaught-der-perfekte-soldat/"
     },
     {
       "type": "button",
-      "layout": "8,3,3,1",
       "icon": "arrow-back",
       "label": "Zurück",
       "action": "back"
