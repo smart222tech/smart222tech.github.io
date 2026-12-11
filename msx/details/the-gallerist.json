@@ -1,37 +1,44 @@
 {
   "type": "pages",
+  "important": true,
   "headline": "The Gallerist",
-  "template": {
-    "type": "separate",
-    "layout": "0,0,4,6",
-    "color": "msx-glass"
-  },
-  "items": [
+  "pages": [
     {
-      "type": "separate",
-      "title": "The Gallerist",
-      "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
-      "imageFiller": "height-center",
-      "imageOverlay": 0,
-      "imagePreload": false
-    },
-    {
-      "type": "separate",
-      "title": "The Gallerist",
-      "headline": "2026 · 94 Min · IMDb 5.4",
-      "text": "Komödie · Drama"
-    },
-    {
-      "type": "button",
-      "icon": "play",
-      "label": "Anbieterseite öffnen",
-      "action": "link:https://www.kellerkino.com/komoedie/the-gallerist/"
-    },
-    {
-      "type": "button",
-      "icon": "arrow-back",
-      "label": "Zurück",
-      "action": "back"
+      "headline": "{txt:msx-yellow:2026}{sp}·{sp}94 Min · IMDb 5.4",
+      "items": [
+        {
+          "type": "default",
+          "layout": "0,0,4,6",
+          "label": "The Gallerist",
+          "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
+          "imageFiller": "cover"
+        },
+        {
+          "type": "teaser",
+          "layout": "4,0,8,1",
+          "label": "The Gallerist"
+        },
+        {
+          "type": "default",
+          "layout": "4,1,8,2",
+          "label": "Komödie · Drama",
+          "headline": "Eine Galeristin bereitet sich auf die Art Basel vor. Ein virales Kunstwerk bringt sie in eine unerwartete Situation."
+        },
+        {
+          "type": "button",
+          "layout": "4,3,4,1",
+          "icon": "play",
+          "label": "Anbieterseite öffnen",
+          "action": "link:https://www.kellerkino.com/komoedie/the-gallerist/"
+        },
+        {
+          "type": "button",
+          "layout": "8,3,3,1",
+          "icon": "arrow-back",
+          "label": "Zurück",
+          "action": "back"
+        }
+      ]
     }
   ]
 }
