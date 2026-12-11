@@ -1,6 +1,6 @@
 {
   "name": "PVUL KELLERKINO MSX",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "style": "overlay",
   "headline": "KELLERKINO",
   "menu": [
@@ -14,7 +14,7 @@
         "headline": "KELLERKINO · Neuerscheinungen",
         "template": {
           "type": "separate",
-          "layout": "0,0,2,4",
+          "layout": "0,0,3,4",
           "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
@@ -22,37 +22,47 @@
           {
             "title": "Klara und die Sonne",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
-            "headline": "2026 · 116 Min · IMDb 6.3",
-            "text": "Drama · Science-Fiction",
-            "action": "link:https://www.kellerkino.com/drama/klara-und-die-sonne/"
+            "action": "content:https://smart222tech.github.io/msx/details/klara.json",
+            "imageOverlay": 0,
+            "imageFiller": "fit",
+            "imageHeight": 3.5,
+            "imagePreload": true
           },
           {
             "title": "How to Rob a Bank",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-            "headline": "2026 · 122 Min · IMDb 6.5",
-            "text": "Action · Krimi · Thriller",
-            "action": "link:https://www.kellerkino.com/action/how-to-rob-a-bank/"
+            "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json",
+            "imageOverlay": 0,
+            "imageFiller": "fit",
+            "imageHeight": 3.5,
+            "imagePreload": true
           },
           {
             "title": "The Gallerist",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
-            "headline": "2026 · 94 Min · IMDb 5.4",
-            "text": "Komödie · Drama",
-            "action": "link:https://www.kellerkino.com/komoedie/the-gallerist/"
+            "action": "content:https://smart222tech.github.io/msx/details/the-gallerist.json",
+            "imageOverlay": 0,
+            "imageFiller": "fit",
+            "imageHeight": 3.5,
+            "imagePreload": true
           },
           {
             "title": "Onslaught – Der perfekte Soldat",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
-            "headline": "2026 · 92 Min · IMDb 5.4",
-            "text": "Action · Horror · Thriller",
-            "action": "link:https://www.kellerkino.com/horror/onslaught-der-perfekte-soldat/"
+            "action": "content:https://smart222tech.github.io/msx/details/onslaught.json",
+            "imageOverlay": 0,
+            "imageFiller": "fit",
+            "imageHeight": 3.5,
+            "imagePreload": true
           },
           {
             "title": "Gaslight Me",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
-            "headline": "2025 · 92 Min · IMDb 4.5",
-            "text": "Thriller · Drama",
-            "action": "link:https://www.kellerkino.com/drama/gaslight-me/"
+            "action": "content:https://smart222tech.github.io/msx/details/gaslight-me.json",
+            "imageOverlay": 0,
+            "imageFiller": "fit",
+            "imageHeight": 3.5,
+            "imagePreload": true
           }
         ]
       }
@@ -96,8 +106,11 @@
           {
             "title": "How to Rob a Bank",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-            "headline": "2026 · IMDb 6.5",
-            "action": "link:https://www.kellerkino.com/action/how-to-rob-a-bank/"
+            "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json",
+            "imageOverlay": 0,
+            "imageFiller": "fit",
+            "imageHeight": 3.5,
+            "imagePreload": true
           },
           {
             "title": "Action-Katalog öffnen",
@@ -124,8 +137,11 @@
           {
             "title": "Klara und die Sonne",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
-            "headline": "2026 · IMDb 6.3",
-            "action": "link:https://www.kellerkino.com/drama/klara-und-die-sonne/"
+            "action": "content:https://smart222tech.github.io/msx/details/klara.json",
+            "imageOverlay": 0,
+            "imageFiller": "fit",
+            "imageHeight": 3.5,
+            "imagePreload": true
           },
           {
             "title": "Science-Fiction-Katalog öffnen",
