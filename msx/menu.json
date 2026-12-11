@@ -1,6 +1,6 @@
 {
   "name": "PVUL KELLERKINO",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "style": "overlay",
   "headline": "KELLERKINO",
   "menu": [
@@ -11,7 +11,7 @@
       "focus": true,
       "data": {
         "type": "pages",
-        "headline": "Willkommen bei Kellerkino",
+        "headline": "KELLERKINO",
         "template": {
           "type": "separate",
           "layout": "0,0,2,3",
@@ -20,18 +20,32 @@
         },
         "items": [
           {
-            "title": "KELLERKINO",
-            "headline": "Filme und Serien entdecken",
-            "text": "Öffne die Kellerkino-Webseite direkt aus Media Station X.",
-            "icon": "msx-white-soft:play",
-            "action": "link:https://kellerkino.com"
+            "title": "Kellerkino – Startseite",
+            "headline": "Aktuelle Filme, Neuerscheinungen und Empfehlungen",
+            "text": "Den öffentlichen Katalog öffnen.",
+            "icon": "msx-white-soft:home",
+            "action": "link:https://www.kellerkino.com/"
           },
           {
-            "title": "Direkt zur Webseite",
-            "headline": "Alle verfügbaren Inhalte",
-            "text": "Der vollständige Katalog, die Suche und die Wiedergabe laufen über Kellerkino.",
-            "icon": "msx-white-soft:link",
-            "action": "link:https://kellerkino.com"
+            "title": "Aktuelle Kinofilme",
+            "headline": "Neue Filme entdecken",
+            "text": "Zur Filmübersicht von Kellerkino.",
+            "icon": "msx-white-soft:movie",
+            "action": "link:https://www.kellerkino.com/tv-film/"
+          },
+          {
+            "title": "Zuletzt hinzugefügt",
+            "headline": "Neue Einträge im Katalog",
+            "text": "Auf der Kellerkino-Startseite findest du die zuletzt hinzugefügten Inhalte.",
+            "icon": "msx-white-soft:clock",
+            "action": "link:https://www.kellerkino.com/"
+          },
+          {
+            "title": "Stark bewertet",
+            "headline": "Bewertete Titel entdecken",
+            "text": "Bewertungen und Empfehlungen im öffentlichen Katalog ansehen.",
+            "icon": "msx-white-soft:star",
+            "action": "link:https://www.kellerkino.com/"
           }
         ]
       }
@@ -51,11 +65,28 @@
         },
         "items": [
           {
-            "title": "Filme auf Kellerkino",
-            "headline": "Filmkatalog öffnen",
-            "text": "Aktuelle Filmübersicht und verfügbare Titel auf der Webseite.",
-            "icon": "msx-white-soft:play",
-            "action": "link:https://kellerkino.com"
+            "title": "Alle Filme",
+            "headline": "Filmübersicht",
+            "text": "Öffentliche Filmkategorien und verfügbare Titel.",
+            "action": "link:https://www.kellerkino.com/tv-film/"
+          },
+          {
+            "title": "Action",
+            "headline": "Actionfilme",
+            "text": "Action-Kategorie öffnen.",
+            "action": "link:https://www.kellerkino.com/action/"
+          },
+          {
+            "title": "Science-Fiction",
+            "headline": "Sci-Fi-Filme",
+            "text": "Science-Fiction-Kategorie öffnen.",
+            "action": "link:https://www.kellerkino.com/science-fiction/"
+          },
+          {
+            "title": "Mystery",
+            "headline": "Mystery-Filme",
+            "text": "Mystery-Kategorie öffnen.",
+            "action": "link:https://www.kellerkino.com/mystery/"
           }
         ]
       }
@@ -75,11 +106,16 @@
         },
         "items": [
           {
-            "title": "Serien auf Kellerkino",
+            "title": "Serien bei Kellerkino",
             "headline": "Serienkatalog öffnen",
-            "text": "Serien, Staffeln und Episoden direkt auf Kellerkino auswählen.",
-            "icon": "msx-white-soft:play",
-            "action": "link:https://kellerkino.com"
+            "text": "Zur öffentlichen Kellerkino-Übersicht wechseln.",
+            "action": "link:https://www.kellerkino.com/"
+          },
+          {
+            "title": "Kategorien",
+            "headline": "Weitere Inhalte",
+            "text": "Kategorien und Serienauswahl auf Kellerkino ansehen.",
+            "action": "link:https://www.kellerkino.com/"
           }
         ]
       }
@@ -99,11 +135,10 @@
         },
         "items": [
           {
-            "title": "Anime auf Kellerkino",
-            "headline": "Anime-Angebot öffnen",
-            "text": "Verfügbare Anime-Titel auf der Kellerkino-Webseite ansehen.",
-            "icon": "msx-white-soft:play",
-            "action": "link:https://kellerkino.com"
+            "title": "Anime entdecken",
+            "headline": "Anime-Angebot",
+            "text": "Öffentliche Anime-Auswahl auf Kellerkino prüfen.",
+            "action": "link:https://www.kellerkino.com/"
           }
         ]
       }
@@ -123,11 +158,10 @@
         },
         "items": [
           {
-            "title": "Dokumentationen auf Kellerkino",
-            "headline": "Dokumentationen entdecken",
-            "text": "Öffne die Webseite und wähle verfügbare Dokumentationen aus.",
-            "icon": "msx-white-soft:play",
-            "action": "link:https://kellerkino.com"
+            "title": "Alle Dokumentationen",
+            "headline": "Dokumentarfilme",
+            "text": "Dokumentarfilm-Kategorie öffnen.",
+            "action": "link:https://www.kellerkino.com/dokumentarfilm/"
           }
         ]
       }
@@ -138,7 +172,7 @@
       "label": "Suche",
       "data": {
         "type": "pages",
-        "headline": "Suche",
+        "headline": "Kellerkino-Suche",
         "template": {
           "type": "separate",
           "layout": "0,0,2,3",
@@ -147,11 +181,16 @@
         },
         "items": [
           {
-            "title": "Kellerkino-Suche",
-            "headline": "Titel suchen",
-            "text": "Die Suchfunktion der Webseite öffnen und nach Filmen oder Serien suchen.",
-            "icon": "msx-white-soft:search",
-            "action": "link:https://kellerkino.com"
+            "title": "Titel suchen",
+            "headline": "Suche auf Kellerkino",
+            "text": "Die Suchseite der öffentlichen Website öffnen.",
+            "action": "link:https://www.kellerkino.com/"
+          },
+          {
+            "title": "A–Z",
+            "headline": "Alphabetische Übersicht",
+            "text": "Alphabetische Titelauswahl auf Kellerkino ansehen.",
+            "action": "link:https://www.kellerkino.com/"
           }
         ]
       }
@@ -172,10 +211,9 @@
         "items": [
           {
             "title": "Kellerkino.com",
-            "headline": "Direkt öffnen",
-            "text": "Zur vollständigen Kellerkino-Webseite wechseln.",
-            "icon": "msx-white-soft:play",
-            "action": "link:https://kellerkino.com"
+            "headline": "Vollständige Webseite",
+            "text": "Website direkt öffnen.",
+            "action": "link:https://www.kellerkino.com/"
           }
         ]
       }
