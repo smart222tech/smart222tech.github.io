@@ -1,6 +1,6 @@
 {
   "name": "PVUL KELLERKINO MSX",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "style": "overlay",
   "headline": "KELLERKINO",
   "menu": [
@@ -24,45 +24,45 @@
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
             "action": "content:https://smart222tech.github.io/msx/details/klara.json",
             "imageOverlay": 0,
-            "imageFiller": "fit",
+            "imageFiller": "height-center",
             "imageHeight": 3.5,
-            "imagePreload": true
+            "imagePreload": false
           },
           {
             "title": "How to Rob a Bank",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
             "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json",
             "imageOverlay": 0,
-            "imageFiller": "fit",
+            "imageFiller": "height-center",
             "imageHeight": 3.5,
-            "imagePreload": true
+            "imagePreload": false
           },
           {
             "title": "The Gallerist",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
             "action": "content:https://smart222tech.github.io/msx/details/the-gallerist.json",
             "imageOverlay": 0,
-            "imageFiller": "fit",
+            "imageFiller": "height-center",
             "imageHeight": 3.5,
-            "imagePreload": true
+            "imagePreload": false
           },
           {
             "title": "Onslaught – Der perfekte Soldat",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
             "action": "content:https://smart222tech.github.io/msx/details/onslaught.json",
             "imageOverlay": 0,
-            "imageFiller": "fit",
+            "imageFiller": "height-center",
             "imageHeight": 3.5,
-            "imagePreload": true
+            "imagePreload": false
           },
           {
             "title": "Gaslight Me",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
             "action": "content:https://smart222tech.github.io/msx/details/gaslight-me.json",
             "imageOverlay": 0,
-            "imageFiller": "fit",
+            "imageFiller": "height-center",
             "imageHeight": 3.5,
-            "imagePreload": true
+            "imagePreload": false
           }
         ],
         "cache": false,
@@ -114,9 +114,9 @@
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
             "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json",
             "imageOverlay": 0,
-            "imageFiller": "fit",
+            "imageFiller": "height-center",
             "imageHeight": 3.5,
-            "imagePreload": true
+            "imagePreload": false
           },
           {
             "title": "Action-Katalog öffnen",
@@ -148,9 +148,9 @@
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
             "action": "content:https://smart222tech.github.io/msx/details/klara.json",
             "imageOverlay": 0,
-            "imageFiller": "fit",
+            "imageFiller": "height-center",
             "imageHeight": 3.5,
-            "imagePreload": true
+            "imagePreload": false
           },
           {
             "title": "Science-Fiction-Katalog öffnen",
