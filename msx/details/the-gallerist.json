@@ -9,30 +9,26 @@
   "items": [
     {
       "type": "separate",
-      "layout": "0,0,4,6",
       "title": "The Gallerist",
       "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
-      "imageFiller": "fit",
+      "imageFiller": "height-center",
       "imageOverlay": 0,
-      "imagePreload": true
+      "imagePreload": false
     },
     {
       "type": "separate",
-      "layout": "4,0,8,2",
       "title": "The Gallerist",
       "headline": "2026 · 94 Min · IMDb 5.4",
       "text": "Komödie · Drama"
     },
     {
       "type": "button",
-      "layout": "4,3,4,1",
       "icon": "play",
-      "label": "Kellerkino-Anbieterseite öffnen",
+      "label": "Anbieterseite öffnen",
       "action": "link:https://www.kellerkino.com/komoedie/the-gallerist/"
     },
     {
       "type": "button",
-      "layout": "8,3,3,1",
       "icon": "arrow-back",
       "label": "Zurück",
       "action": "back"
