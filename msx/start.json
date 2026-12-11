@@ -1,6 +1,6 @@
 {
   "name": "PVUL KELLERKINO MSX",
-  "version": "5.1.0",
-  "parameter": "menu:request:interaction:init@https://smart222tech.github.io/msx/index.html?v=5.1.0",
+  "version": "5.2.0",
+  "parameter": "menu:request:interaction:init@https://smart222tech.github.io/msx/index.html?v=5.2.0",
   "note": "Media Station X 0.1.82 or higher required."
 }
