@@ -1,219 +1,178 @@
 {
-  "name": "PVUL KELLERKINO",
-  "version": "2.0.0",
+  "name": "PVUL KELLERKINO MSX",
+  "version": "3.0.1",
   "style": "overlay",
   "headline": "KELLERKINO",
   "menu": [
     {
       "id": "home",
-      "icon": "home",
-      "label": "Startseite",
+      "label": "Neuerscheinungen",
+      "icon": "movie",
       "focus": true,
       "data": {
         "type": "pages",
-        "headline": "KELLERKINO",
+        "headline": "KELLERKINO · Neuerscheinungen",
         "template": {
           "type": "separate",
-          "layout": "0,0,2,3",
+          "layout": "0,0,2,4",
           "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
         "items": [
           {
-            "title": "Kellerkino – Startseite",
-            "headline": "Aktuelle Filme, Neuerscheinungen und Empfehlungen",
-            "text": "Den öffentlichen Katalog öffnen.",
-            "icon": "msx-white-soft:home",
-            "action": "link:https://www.kellerkino.com/"
+            "title": "Klara und die Sonne",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
+            "headline": "2026 · 116 Min · IMDb 6.3",
+            "text": "Drama · Science-Fiction",
+            "action": "link:https://www.kellerkino.com/drama/klara-und-die-sonne/"
           },
           {
-            "title": "Aktuelle Kinofilme",
-            "headline": "Neue Filme entdecken",
-            "text": "Zur Filmübersicht von Kellerkino.",
-            "icon": "msx-white-soft:movie",
-            "action": "link:https://www.kellerkino.com/tv-film/"
+            "title": "How to Rob a Bank",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+            "headline": "2026 · 122 Min · IMDb 6.5",
+            "text": "Action · Krimi · Thriller",
+            "action": "link:https://www.kellerkino.com/action/how-to-rob-a-bank/"
           },
           {
-            "title": "Zuletzt hinzugefügt",
-            "headline": "Neue Einträge im Katalog",
-            "text": "Auf der Kellerkino-Startseite findest du die zuletzt hinzugefügten Inhalte.",
-            "icon": "msx-white-soft:clock",
-            "action": "link:https://www.kellerkino.com/"
+            "title": "The Gallerist",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
+            "headline": "2026 · 94 Min · IMDb 5.4",
+            "text": "Komödie · Drama",
+            "action": "link:https://www.kellerkino.com/komoedie/the-gallerist/"
           },
           {
-            "title": "Stark bewertet",
-            "headline": "Bewertete Titel entdecken",
-            "text": "Bewertungen und Empfehlungen im öffentlichen Katalog ansehen.",
-            "icon": "msx-white-soft:star",
-            "action": "link:https://www.kellerkino.com/"
+            "title": "Onslaught – Der perfekte Soldat",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
+            "headline": "2026 · 92 Min · IMDb 5.4",
+            "text": "Action · Horror · Thriller",
+            "action": "link:https://www.kellerkino.com/horror/onslaught-der-perfekte-soldat/"
+          },
+          {
+            "title": "Gaslight Me",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
+            "headline": "2025 · 92 Min · IMDb 4.5",
+            "text": "Thriller · Drama",
+            "action": "link:https://www.kellerkino.com/drama/gaslight-me/"
           }
         ]
       }
     },
     {
-      "id": "movies",
+      "id": "all",
+      "label": "Alle Filme",
       "icon": "movie",
-      "label": "Filme",
       "data": {
         "type": "pages",
-        "headline": "Filme",
+        "headline": "Filmkatalog",
         "template": {
           "type": "separate",
-          "layout": "0,0,2,3",
+          "layout": "0,0,2,4",
           "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
         "items": [
           {
-            "title": "Alle Filme",
-            "headline": "Filmübersicht",
-            "text": "Öffentliche Filmkategorien und verfügbare Titel.",
+            "title": "Filmübersicht öffnen",
+            "text": "Die komplette öffentliche Filmliste von Kellerkino.",
             "action": "link:https://www.kellerkino.com/tv-film/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "action",
+      "label": "Action",
+      "icon": "flash-on",
+      "data": {
+        "type": "pages",
+        "headline": "Action",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "How to Rob a Bank",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+            "headline": "2026 · IMDb 6.5",
+            "action": "link:https://www.kellerkino.com/action/how-to-rob-a-bank/"
           },
           {
-            "title": "Action",
-            "headline": "Actionfilme",
-            "text": "Action-Kategorie öffnen.",
+            "title": "Action-Katalog öffnen",
+            "text": "Weitere Actionfilme ansehen.",
             "action": "link:https://www.kellerkino.com/action/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scifi",
+      "label": "Science-Fiction",
+      "icon": "public",
+      "data": {
+        "type": "pages",
+        "headline": "Science-Fiction",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "Klara und die Sonne",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
+            "headline": "2026 · IMDb 6.3",
+            "action": "link:https://www.kellerkino.com/drama/klara-und-die-sonne/"
           },
           {
-            "title": "Science-Fiction",
-            "headline": "Sci-Fi-Filme",
-            "text": "Science-Fiction-Kategorie öffnen.",
+            "title": "Science-Fiction-Katalog öffnen",
             "action": "link:https://www.kellerkino.com/science-fiction/"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "id": "mystery",
+      "label": "Mystery",
+      "icon": "visibility",
+      "data": {
+        "type": "pages",
+        "headline": "Mystery",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
           {
-            "title": "Mystery",
-            "headline": "Mystery-Filme",
-            "text": "Mystery-Kategorie öffnen.",
+            "title": "Mystery-Katalog öffnen",
+            "text": "Weitere Mysteryfilme ansehen.",
             "action": "link:https://www.kellerkino.com/mystery/"
           }
         ]
       }
     },
     {
-      "id": "series",
-      "icon": "tv",
-      "label": "Serien",
-      "data": {
-        "type": "pages",
-        "headline": "Serien",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,3",
-          "icon": "msx-white-soft:tv",
-          "color": "msx-glass"
-        },
-        "items": [
-          {
-            "title": "Serien bei Kellerkino",
-            "headline": "Serienkatalog öffnen",
-            "text": "Zur öffentlichen Kellerkino-Übersicht wechseln.",
-            "action": "link:https://www.kellerkino.com/"
-          },
-          {
-            "title": "Kategorien",
-            "headline": "Weitere Inhalte",
-            "text": "Kategorien und Serienauswahl auf Kellerkino ansehen.",
-            "action": "link:https://www.kellerkino.com/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "anime",
-      "icon": "star",
-      "label": "Anime",
-      "data": {
-        "type": "pages",
-        "headline": "Anime",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,3",
-          "icon": "msx-white-soft:star",
-          "color": "msx-glass"
-        },
-        "items": [
-          {
-            "title": "Anime entdecken",
-            "headline": "Anime-Angebot",
-            "text": "Öffentliche Anime-Auswahl auf Kellerkino prüfen.",
-            "action": "link:https://www.kellerkino.com/"
-          }
-        ]
-      }
-    },
-    {
       "id": "docs",
-      "icon": "info",
       "label": "Dokumentationen",
+      "icon": "info",
       "data": {
         "type": "pages",
         "headline": "Dokumentationen",
         "template": {
           "type": "separate",
-          "layout": "0,0,2,3",
-          "icon": "msx-white-soft:info",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
         "items": [
           {
-            "title": "Alle Dokumentationen",
-            "headline": "Dokumentarfilme",
-            "text": "Dokumentarfilm-Kategorie öffnen.",
+            "title": "Dokumentarfilm-Katalog öffnen",
             "action": "link:https://www.kellerkino.com/dokumentarfilm/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "search",
-      "icon": "search",
-      "label": "Suche",
-      "data": {
-        "type": "pages",
-        "headline": "Kellerkino-Suche",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,3",
-          "icon": "msx-white-soft:search",
-          "color": "msx-glass"
-        },
-        "items": [
-          {
-            "title": "Titel suchen",
-            "headline": "Suche auf Kellerkino",
-            "text": "Die Suchseite der öffentlichen Website öffnen.",
-            "action": "link:https://www.kellerkino.com/"
-          },
-          {
-            "title": "A–Z",
-            "headline": "Alphabetische Übersicht",
-            "text": "Alphabetische Titelauswahl auf Kellerkino ansehen.",
-            "action": "link:https://www.kellerkino.com/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "website",
-      "icon": "link",
-      "label": "Kellerkino Webseite",
-      "data": {
-        "type": "pages",
-        "headline": "Kellerkino Webseite",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,3",
-          "icon": "msx-white-soft:link",
-          "color": "msx-glass"
-        },
-        "items": [
-          {
-            "title": "Kellerkino.com",
-            "headline": "Vollständige Webseite",
-            "text": "Website direkt öffnen.",
-            "action": "link:https://www.kellerkino.com/"
           }
         ]
       }
