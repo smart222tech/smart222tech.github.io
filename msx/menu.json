@@ -1,6 +1,6 @@
 {
   "name": "PVUL KELLERKINO MSX",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "style": "overlay",
   "headline": "KELLERKINO",
   "menu": [
@@ -64,7 +64,10 @@
             "imageHeight": 3.5,
             "imagePreload": true
           }
-        ]
+        ],
+        "cache": false,
+        "reuse": false,
+        "restore": false
       }
     },
     {
@@ -86,7 +89,10 @@
             "text": "Die komplette öffentliche Filmliste von Kellerkino.",
             "action": "link:https://www.kellerkino.com/tv-film/"
           }
-        ]
+        ],
+        "cache": false,
+        "reuse": false,
+        "restore": false
       }
     },
     {
@@ -117,7 +123,10 @@
             "text": "Weitere Actionfilme ansehen.",
             "action": "link:https://www.kellerkino.com/action/"
           }
-        ]
+        ],
+        "cache": false,
+        "reuse": false,
+        "restore": false
       }
     },
     {
@@ -147,7 +156,10 @@
             "title": "Science-Fiction-Katalog öffnen",
             "action": "link:https://www.kellerkino.com/science-fiction/"
           }
-        ]
+        ],
+        "cache": false,
+        "reuse": false,
+        "restore": false
       }
     },
     {
@@ -169,7 +181,10 @@
             "text": "Weitere Mysteryfilme ansehen.",
             "action": "link:https://www.kellerkino.com/mystery/"
           }
-        ]
+        ],
+        "cache": false,
+        "reuse": false,
+        "restore": false
       }
     },
     {
@@ -190,8 +205,14 @@
             "title": "Dokumentarfilm-Katalog öffnen",
             "action": "link:https://www.kellerkino.com/dokumentarfilm/"
           }
-        ]
+        ],
+        "cache": false,
+        "reuse": false,
+        "restore": false
       }
     }
-  ]
+  ],
+  "cache": false,
+  "reuse": false,
+  "restore": false
 }
