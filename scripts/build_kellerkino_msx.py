@@ -132,3 +132,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Workflow trigger: rebuild catalogue after the scraper has been committed.
