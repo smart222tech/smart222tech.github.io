@@ -1,218 +1,188 @@
 {
-  "name": "PVUL KELLERKINO MSX",
-  "version": "3.3.0",
-  "style": "overlay",
-  "headline": "KELLERKINO",
+  "headline": "{ico:movie}{sp}KELLERKINO",
   "menu": [
     {
       "id": "home",
-      "label": "Neuerscheinungen",
-      "icon": "movie",
+      "label": "{ico:home}{sp}Startseite",
       "focus": true,
       "data": {
         "type": "pages",
-        "headline": "KELLERKINO · Neuerscheinungen",
+        "headline": "KELLERKINO · Highlights",
         "template": {
-          "type": "separate",
-          "layout": "0,0,3,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass"
+          "type": "default",
+          "layout": "0,0,2,4",
+          "color": "msx-glass",
+          "imageFiller": "cover"
         },
         "items": [
           {
-            "title": "Klara und die Sonne",
+            "label": "Klara und die Sonne",
+            "headline": "2026 · 116 Min · IMDb 6.3",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
-            "action": "content:https://smart222tech.github.io/msx/details/klara.json",
-            "imageOverlay": 0,
-            "imageFiller": "height-center",
-            "imageHeight": 3.5,
-            "imagePreload": false
+            "action": "content:https://smart222tech.github.io/msx/details/klara.json"
           },
           {
-            "title": "How to Rob a Bank",
+            "label": "How to Rob a Bank",
+            "headline": "2026 · 122 Min · IMDb 6.5",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-            "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json",
-            "imageOverlay": 0,
-            "imageFiller": "height-center",
-            "imageHeight": 3.5,
-            "imagePreload": false
+            "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json"
           },
           {
-            "title": "The Gallerist",
+            "label": "The Gallerist",
+            "headline": "2026 · 94 Min · IMDb 5.4",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
-            "action": "content:https://smart222tech.github.io/msx/details/the-gallerist.json",
-            "imageOverlay": 0,
-            "imageFiller": "height-center",
-            "imageHeight": 3.5,
-            "imagePreload": false
+            "action": "content:https://smart222tech.github.io/msx/details/the-gallerist.json"
           },
           {
-            "title": "Onslaught – Der perfekte Soldat",
+            "label": "Onslaught – Der perfekte Soldat",
+            "headline": "2026 · 92 Min · IMDb 5.4",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
-            "action": "content:https://smart222tech.github.io/msx/details/onslaught.json",
-            "imageOverlay": 0,
-            "imageFiller": "height-center",
-            "imageHeight": 3.5,
-            "imagePreload": false
+            "action": "content:https://smart222tech.github.io/msx/details/onslaught.json"
           },
           {
-            "title": "Gaslight Me",
+            "label": "Gaslight Me",
+            "headline": "2025 · 92 Min · IMDb 4.5",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
-            "action": "content:https://smart222tech.github.io/msx/details/gaslight-me.json",
-            "imageOverlay": 0,
-            "imageFiller": "height-center",
-            "imageHeight": 3.5,
-            "imagePreload": false
+            "action": "content:https://smart222tech.github.io/msx/details/gaslight-me.json"
           }
-        ],
-        "cache": false,
-        "reuse": false,
-        "restore": false
+        ]
       }
     },
     {
-      "id": "all",
-      "label": "Alle Filme",
-      "icon": "movie",
+      "id": "new",
+      "label": "{ico:movie}{sp}Neuerscheinungen",
       "data": {
         "type": "pages",
-        "headline": "Filmkatalog",
+        "headline": "Neuerscheinungen",
         "template": {
-          "type": "separate",
+          "type": "default",
           "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass"
+          "color": "msx-glass",
+          "imageFiller": "cover"
         },
         "items": [
           {
-            "title": "Filmübersicht öffnen",
-            "text": "Die komplette öffentliche Filmliste von Kellerkino.",
-            "action": "link:https://www.kellerkino.com/tv-film/"
+            "label": "Klara und die Sonne",
+            "headline": "2026 · 116 Min · IMDb 6.3",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/klara.json"
+          },
+          {
+            "label": "How to Rob a Bank",
+            "headline": "2026 · 122 Min · IMDb 6.5",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json"
+          },
+          {
+            "label": "The Gallerist",
+            "headline": "2026 · 94 Min · IMDb 5.4",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/the-gallerist.json"
+          },
+          {
+            "label": "Onslaught – Der perfekte Soldat",
+            "headline": "2026 · 92 Min · IMDb 5.4",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/onslaught.json"
+          },
+          {
+            "label": "Gaslight Me",
+            "headline": "2025 · 92 Min · IMDb 4.5",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/gaslight-me.json"
           }
-        ],
-        "cache": false,
-        "reuse": false,
-        "restore": false
+        ]
       }
     },
     {
       "id": "action",
-      "label": "Action",
-      "icon": "flash-on",
+      "label": "{ico:flash-on}{sp}Action & Thriller",
       "data": {
         "type": "pages",
-        "headline": "Action",
+        "headline": "Action & Thriller",
         "template": {
-          "type": "separate",
+          "type": "default",
           "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass"
+          "color": "msx-glass",
+          "imageFiller": "cover"
         },
         "items": [
           {
-            "title": "How to Rob a Bank",
+            "label": "How to Rob a Bank",
+            "headline": "2026 · 122 Min · IMDb 6.5",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-            "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json",
-            "imageOverlay": 0,
-            "imageFiller": "height-center",
-            "imageHeight": 3.5,
-            "imagePreload": false
+            "action": "content:https://smart222tech.github.io/msx/details/how-to-rob-a-bank.json"
           },
           {
-            "title": "Action-Katalog öffnen",
-            "text": "Weitere Actionfilme ansehen.",
-            "action": "link:https://www.kellerkino.com/action/"
+            "label": "Onslaught – Der perfekte Soldat",
+            "headline": "2026 · 92 Min · IMDb 5.4",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/onslaught.json"
+          },
+          {
+            "label": "Gaslight Me",
+            "headline": "2025 · 92 Min · IMDb 4.5",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/gaslight-me.json"
           }
-        ],
-        "cache": false,
-        "reuse": false,
-        "restore": false
+        ]
+      }
+    },
+    {
+      "id": "drama",
+      "label": "{ico:theater-comedy}{sp}Drama & Komödie",
+      "data": {
+        "type": "pages",
+        "headline": "Drama & Komödie",
+        "template": {
+          "type": "default",
+          "layout": "0,0,2,4",
+          "color": "msx-glass",
+          "imageFiller": "cover"
+        },
+        "items": [
+          {
+            "label": "Klara und die Sonne",
+            "headline": "2026 · 116 Min · IMDb 6.3",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/klara.json"
+          },
+          {
+            "label": "The Gallerist",
+            "headline": "2026 · 94 Min · IMDb 5.4",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/the-gallerist.json"
+          },
+          {
+            "label": "Gaslight Me",
+            "headline": "2025 · 92 Min · IMDb 4.5",
+            "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
+            "action": "content:https://smart222tech.github.io/msx/details/gaslight-me.json"
+          }
+        ]
       }
     },
     {
       "id": "scifi",
-      "label": "Science-Fiction",
-      "icon": "public",
+      "label": "{ico:public}{sp}Science-Fiction",
       "data": {
         "type": "pages",
         "headline": "Science-Fiction",
         "template": {
-          "type": "separate",
+          "type": "default",
           "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass"
+          "color": "msx-glass",
+          "imageFiller": "cover"
         },
         "items": [
           {
-            "title": "Klara und die Sonne",
+            "label": "Klara und die Sonne",
+            "headline": "2026 · 116 Min · IMDb 6.3",
             "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
-            "action": "content:https://smart222tech.github.io/msx/details/klara.json",
-            "imageOverlay": 0,
-            "imageFiller": "height-center",
-            "imageHeight": 3.5,
-            "imagePreload": false
-          },
-          {
-            "title": "Science-Fiction-Katalog öffnen",
-            "action": "link:https://www.kellerkino.com/science-fiction/"
+            "action": "content:https://smart222tech.github.io/msx/details/klara.json"
           }
-        ],
-        "cache": false,
-        "reuse": false,
-        "restore": false
-      }
-    },
-    {
-      "id": "mystery",
-      "label": "Mystery",
-      "icon": "visibility",
-      "data": {
-        "type": "pages",
-        "headline": "Mystery",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass"
-        },
-        "items": [
-          {
-            "title": "Mystery-Katalog öffnen",
-            "text": "Weitere Mysteryfilme ansehen.",
-            "action": "link:https://www.kellerkino.com/mystery/"
-          }
-        ],
-        "cache": false,
-        "reuse": false,
-        "restore": false
-      }
-    },
-    {
-      "id": "docs",
-      "label": "Dokumentationen",
-      "icon": "info",
-      "data": {
-        "type": "pages",
-        "headline": "Dokumentationen",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
-          "color": "msx-glass"
-        },
-        "items": [
-          {
-            "title": "Dokumentarfilm-Katalog öffnen",
-            "action": "link:https://www.kellerkino.com/dokumentarfilm/"
-          }
-        ],
-        "cache": false,
-        "reuse": false,
-        "restore": false
+        ]
       }
     }
-  ],
-  "cache": false,
-  "reuse": false,
-  "restore": false
+  ]
 }
