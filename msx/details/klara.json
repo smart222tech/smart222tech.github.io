@@ -1,37 +1,44 @@
 {
   "type": "pages",
+  "important": true,
   "headline": "Klara und die Sonne",
-  "template": {
-    "type": "separate",
-    "layout": "0,0,4,6",
-    "color": "msx-glass"
-  },
-  "items": [
+  "pages": [
     {
-      "type": "separate",
-      "title": "Klara und die Sonne",
-      "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
-      "imageFiller": "height-center",
-      "imageOverlay": 0,
-      "imagePreload": false
-    },
-    {
-      "type": "separate",
-      "title": "Klara und die Sonne",
-      "headline": "2026 · 116 Min · IMDb 6.3",
-      "text": "Drama · Science-Fiction"
-    },
-    {
-      "type": "button",
-      "icon": "play",
-      "label": "Anbieterseite öffnen",
-      "action": "link:https://www.kellerkino.com/drama/klara-und-die-sonne/"
-    },
-    {
-      "type": "button",
-      "icon": "arrow-back",
-      "label": "Zurück",
-      "action": "back"
+      "headline": "{txt:msx-yellow:2026}{sp}·{sp}116 Min · IMDb 6.3",
+      "items": [
+        {
+          "type": "default",
+          "layout": "0,0,4,6",
+          "label": "Klara und die Sonne",
+          "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/3WYLYMHDsVVr7roskJ68t5FFiSr.jpg",
+          "imageFiller": "cover"
+        },
+        {
+          "type": "teaser",
+          "layout": "4,0,8,1",
+          "label": "Klara und die Sonne"
+        },
+        {
+          "type": "default",
+          "layout": "4,1,8,2",
+          "label": "Science-Fiction · Drama",
+          "headline": "Klara, eine Künstliche Freundin, sucht das perfekte Zuhause. Als sie Josie trifft, beginnt sie, einer Familie nach einem schweren Verlust neuen Halt zu geben."
+        },
+        {
+          "type": "button",
+          "layout": "4,3,4,1",
+          "icon": "play",
+          "label": "Anbieterseite öffnen",
+          "action": "link:https://www.kellerkino.com/drama/klara-und-die-sonne/"
+        },
+        {
+          "type": "button",
+          "layout": "8,3,3,1",
+          "icon": "arrow-back",
+          "label": "Zurück",
+          "action": "back"
+        }
+      ]
     }
   ]
 }
