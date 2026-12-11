@@ -1,37 +1,44 @@
 {
   "type": "pages",
+  "important": true,
   "headline": "Onslaught – Der perfekte Soldat",
-  "template": {
-    "type": "separate",
-    "layout": "0,0,4,6",
-    "color": "msx-glass"
-  },
-  "items": [
+  "pages": [
     {
-      "type": "separate",
-      "title": "Onslaught – Der perfekte Soldat",
-      "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
-      "imageFiller": "height-center",
-      "imageOverlay": 0,
-      "imagePreload": false
-    },
-    {
-      "type": "separate",
-      "title": "Onslaught – Der perfekte Soldat",
-      "headline": "2026 · 92 Min · IMDb 5.4",
-      "text": "Action · Horror · Thriller"
-    },
-    {
-      "type": "button",
-      "icon": "play",
-      "label": "Anbieterseite öffnen",
-      "action": "link:https://www.kellerkino.com/horror/onslaught-der-perfekte-soldat/"
-    },
-    {
-      "type": "button",
-      "icon": "arrow-back",
-      "label": "Zurück",
-      "action": "back"
+      "headline": "{txt:msx-yellow:2026}{sp}·{sp}92 Min · IMDb 5.4",
+      "items": [
+        {
+          "type": "default",
+          "layout": "0,0,4,6",
+          "label": "Onslaught – Der perfekte Soldat",
+          "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/cc7YGRMYvOGm5i3wpS5TQGzBCwY.jpg",
+          "imageFiller": "cover"
+        },
+        {
+          "type": "teaser",
+          "layout": "4,0,8,1",
+          "label": "Onslaught – Der perfekte Soldat"
+        },
+        {
+          "type": "default",
+          "layout": "4,1,8,2",
+          "label": "Action · Horror · Thriller",
+          "headline": "Nach einem fehlgeschlagenen Militärexperiment zieht eine Einheit genetisch veränderter Supersoldaten eine Spur der Verwüstung."
+        },
+        {
+          "type": "button",
+          "layout": "4,3,4,1",
+          "icon": "play",
+          "label": "Anbieterseite öffnen",
+          "action": "link:https://www.kellerkino.com/horror/onslaught-der-perfekte-soldat/"
+        },
+        {
+          "type": "button",
+          "layout": "8,3,3,1",
+          "icon": "arrow-back",
+          "label": "Zurück",
+          "action": "back"
+        }
+      ]
     }
   ]
 }
