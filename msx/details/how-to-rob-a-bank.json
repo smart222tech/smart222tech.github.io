@@ -1,0 +1,41 @@
+{
+  "type": "pages",
+  "headline": "How to Rob a Bank",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,4,6",
+    "color": "msx-glass"
+  },
+  "items": [
+    {
+      "type": "separate",
+      "layout": "0,0,4,6",
+      "title": "How to Rob a Bank",
+      "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "imageFiller": "fit",
+      "imageOverlay": 0,
+      "imagePreload": true
+    },
+    {
+      "type": "separate",
+      "layout": "4,0,8,2",
+      "title": "How to Rob a Bank",
+      "headline": "2026 · 122 Min · IMDb 6.5",
+      "text": "Action · Krimi · Thriller"
+    },
+    {
+      "type": "button",
+      "layout": "4,3,4,1",
+      "icon": "play",
+      "label": "Kellerkino-Anbieterseite öffnen",
+      "action": "link:https://www.kellerkino.com/action/how-to-rob-a-bank/"
+    },
+    {
+      "type": "button",
+      "layout": "8,3,3,1",
+      "icon": "arrow-back",
+      "label": "Zurück",
+      "action": "back"
+    }
+  ]
+}
