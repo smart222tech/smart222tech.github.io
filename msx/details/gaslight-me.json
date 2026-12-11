@@ -9,30 +9,26 @@
   "items": [
     {
       "type": "separate",
-      "layout": "0,0,4,6",
       "title": "Gaslight Me",
       "image": "https://www.kellerkino.com/wp-content/uploads/2026/12/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
-      "imageFiller": "fit",
+      "imageFiller": "height-center",
       "imageOverlay": 0,
-      "imagePreload": true
+      "imagePreload": false
     },
     {
       "type": "separate",
-      "layout": "4,0,8,2",
       "title": "Gaslight Me",
       "headline": "2025 · 92 Min · IMDb 4.5",
       "text": "Thriller · Drama"
     },
     {
       "type": "button",
-      "layout": "4,3,4,1",
       "icon": "play",
-      "label": "Kellerkino-Anbieterseite öffnen",
+      "label": "Anbieterseite öffnen",
       "action": "link:https://www.kellerkino.com/drama/gaslight-me/"
     },
     {
       "type": "button",
-      "layout": "8,3,3,1",
       "icon": "arrow-back",
       "label": "Zurück",
       "action": "back"
